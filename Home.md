@@ -1,6 +1,6 @@
-# TrackDuino is Track Display for a Commodore 1541 Floppy Drive (Retro Hardware)
+## TrackDuino is Track Display for a Commodore 1541 Floppy Drive (Retro Hardware)
 
-## Nessecary Hardware:
+### Nessecary Hardware:
 * an old 1541 Floppy Drive
 * an arduino Nano [3€]
 * a TM1637 display (4x 7 segment) [1€]
